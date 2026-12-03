@@ -6,7 +6,7 @@ const steps = [
   "While it is still hot, spread 2 tbsp peanut butter edge to edge so it melts into a glossy pool.",
   "Drizzle 1 tbsp honey over in a slow zigzag and let it sink in for 10 seconds.",
   "Dust with 1/2 tsp cinnamon, then a pinch of chili flakes - the sweet heat blooms in the warm honey.",
-  "Eat at once, standing at the counter, while the crust still crackles.",
+  "Take the first bite at the counter - honey dripping, peanut butter molten, crust shattering - before midnight swallows the crunch.",
 ];
 const recipe = steps.join(" ");
 
